@@ -18,7 +18,7 @@ Write-Host "Activating virtual environment..." -ForegroundColor Blue
 # Check if dependencies are installed
 if (-not (Test-Path "venv\Lib\site-packages\fastapi")) {
     Write-Host "Installing Python dependencies..." -ForegroundColor Yellow
-    pip install -q -r requirements.txt
+    pip install -r requirements.txt
 }
 
 # Start backend (inherit current session environment so network/DNS settings are preserved)
